@@ -95,19 +95,11 @@ Together, the CAD design, 3D printing, embedded firmware, and RGB lighting come 
 
 Complete assembly instructions and testing procedures are available in the tutorials below — from 3D printing the enclosure to uploading the firmware and assembling the final product.
 
-- **Instructables:** [Halo – A Modern Desk Lamp](https://www.instructables.com/Halo-a-Modern-Desk-Lamp/)
-- **Hackster.io:** [Halo – A Modern Desk Lamp](https://www.hackster.io/NEXTBUILDER/halo-a-modern-desk-lamp-083fcc)
-- **Hackaday.io:** [Halo – A Modern Desk Lamp](https://hackaday.io/project/206225-halo-a-modern-desk-lamp)
+- **Instructables:** https://www.instructables.com/Halo-a-Modern-Desk-Lamp/
+- **Hackster.io:** https://www.hackster.io/NEXTBUILDER/halo-a-modern-desk-lamp-083fcc
+- **Hackaday.io:** https://hackaday.io/project/206225-halo-a-modern-desk-lamp
 
 All project resources — including firmware, CAD models, STL files, and circuit diagrams — are available in this GitHub repository.
-
-<br/>
-
-## 📄 License
-
-This project is provided for **personal and educational use only**.
-
-Commercial use, resale, redistribution, or inclusion in commercial products is prohibited without prior written permission from the author. For licensing or collaboration inquiries, reach out via the social links above.
 
 <br/>
 
